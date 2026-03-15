@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+
+  font-family:'Outfit',sans-serif;
+
+  min-height:100vh;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  background:
+          radial-gradient(circle at 20% 20%, rgba(0,255,255,0.2), transparent 40%),
+          radial-gradient(circle at 80% 30%, rgba(255,0,255,0.2), transparent 40%),
+          radial-gradient(circle at 50% 80%, rgba(0,150,255,0.25), transparent 40%),
+          #050509;
+
+  color:white;
+
+  overflow-x:hidden;
+
+}

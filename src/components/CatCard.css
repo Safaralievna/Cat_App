@@ -1,0 +1,42 @@
+.cat-card{
+
+    display:flex;
+    justify-content:center;
+    margin-bottom:35px;
+
+}
+
+.cat-card img{
+
+    width:330px;
+    height:330px;
+
+    object-fit:cover;
+
+    border-radius:22px;
+
+    border:1px solid rgba(255,255,255,0.15);
+
+    background:rgba(255,255,255,0.05);
+
+    backdrop-filter: blur(10px);
+
+    box-shadow:
+
+            0 10px 40px rgba(0,0,0,0.7),
+            0 0 60px rgba(0,255,255,0.15);
+
+    transition:0.5s;
+
+}
+
+.cat-card img:hover{
+
+    transform:scale(1.07) rotate(1deg);
+
+    box-shadow:
+
+            0 25px 80px rgba(0,0,0,0.9),
+            0 0 100px rgba(0,255,255,0.3);
+
+}
